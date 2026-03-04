@@ -1,0 +1,9 @@
+### LICENSE.txt (basit lisans)
+```txt
+Personal & Commercial Use License
+
+You may use this UI kit in personal and commercial projects.
+You may NOT resell, redistribute, or upload this source as a competing product/package.
+You may NOT claim authorship of the original UI kit.
+
+© 2026 ModernFlutterKits
