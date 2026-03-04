@@ -1,28 +1,21 @@
-# Budget / Expense Tracker UI Kit (Flutter)
+# Budget App UI
 
-A modern, premium Flutter UI kit for an Expense Tracker / Budget app.
-Includes a dashboard, add transaction screen, and analytics charts.
-Built with clean modular structure.
+A modern and clean Flutter budget management app UI.
 
 ## ✨ Features
-- Premium dark theme (Material 3)
-- Dashboard: summary cards + category chips + recent transactions
-- Add transaction screen: income/expense toggle, category, date picker, note
-- Analytics: pie chart + weekly line trend (fl_chart)
-- Fake data included (ready to demo)
+- Clean and modern design
+- Responsive layout
+- Modular architecture
+- Easy to extend for backend integration
 
-## 📁 Folder Structure
-lib/
-  core/
-    constants/
-    theme/
-  shared/widgets/
-  features/expense/
-    models/
-    view/
-    widgets/
+## 🛠 Tech Stack
 
-## 🚀 Run
-1) Install dependencies
-```bash
-flutter pub get
+- Flutter
+- Dart
+
+## 📸 Screenshots
+<img width="1320" height="2868" alt="simulator_screenshot_8340C75C-D217-4F95-9794-9F89266D1687" src="https://github.com/user-attachments/assets/2885f144-00f1-4c54-947b-e3088020d474" />
+<img width="1320" height="2868" alt="simulator_screenshot_052C7444-E27E-4616-942F-7EF71AA6D352" src="https://github.com/user-attachments/assets/336e7bf3-c750-4ba0-8d66-3847f9d01d2f" />
+
+## 🚀 Purpose
+This project demonstrates UI architecture and design principles for financial mobile applications.
