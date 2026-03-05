@@ -1,5 +1,5 @@
 # Budget App UI
-
+Flutter UI project for a modern budget management mobile application.
 A modern and clean Flutter budget management app UI.
 
 ## ✨ Features
